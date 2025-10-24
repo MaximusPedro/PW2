@@ -8,3 +8,4 @@ git push -u origin main
 
 
 Hoje o dia esta ensolarado!
+e uma otmo dia para encher a garrafa de agua
